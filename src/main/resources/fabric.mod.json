@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "mediablocks",
+  "version": "0.2.0",
+  "name": "MediaBlocks",
+  "description": "TVs & Radio playing YouTube via WaterMedia (Minecraft 26.1.2).",
+  "authors": [
+    "MediaBlocks"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "pl.mediablocks.MediaBlocks"
+    ],
+    "client": [
+      "pl.mediablocks.MediaBlocksClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "recommends": {
+    "watermedia": ">=3.0.0"
+  }
+}

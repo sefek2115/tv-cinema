@@ -1,0 +1,19 @@
+{
+  "block.mediablocks.small_tv": "Small TV",
+  "block.mediablocks.large_tv": "Large TV",
+  "block.mediablocks.huge_tv": "Huge Wall TV",
+  "block.mediablocks.radio": "Radio",
+  "gui.mediablocks.url_label": "YouTube link:",
+  "gui.mediablocks.url_hint": "Paste the link here (Ctrl+V)",
+  "gui.mediablocks.url_example": "E.g. https://www.youtube.com/watch?v=...",
+  "gui.mediablocks.volume": "Volume: %s%%",
+  "gui.mediablocks.brightness": "Brightness: %s%%",
+  "gui.mediablocks.play": "▶ Play",
+  "gui.mediablocks.stop": "■ Stop",
+  "gui.mediablocks.save": "Save",
+  "gui.mediablocks.cancel": "Cancel",
+  "gui.mediablocks.status_on": "Status: on",
+  "gui.mediablocks.status_off": "Status: off",
+  "gui.mediablocks.restart": "⟲ Restart",
+  "gui.mediablocks.close": "Close"
+}

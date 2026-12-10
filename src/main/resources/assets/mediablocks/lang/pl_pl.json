@@ -1,0 +1,19 @@
+{
+  "block.mediablocks.small_tv": "Mały telewizor",
+  "block.mediablocks.large_tv": "Duży telewizor",
+  "block.mediablocks.huge_tv": "Ogromny telewizor (ścienny)",
+  "block.mediablocks.radio": "Radio",
+  "gui.mediablocks.url_label": "Link do YouTube:",
+  "gui.mediablocks.url_hint": "Wklej tutaj link (Ctrl+V)",
+  "gui.mediablocks.url_example": "Np. https://www.youtube.com/watch?v=...",
+  "gui.mediablocks.volume": "Głośność: %s%%",
+  "gui.mediablocks.brightness": "Jasność: %s%%",
+  "gui.mediablocks.play": "▶ Odtwórz",
+  "gui.mediablocks.stop": "■ Stop",
+  "gui.mediablocks.save": "Zapisz",
+  "gui.mediablocks.cancel": "Anuluj",
+  "gui.mediablocks.status_on": "Stan: włączone",
+  "gui.mediablocks.status_off": "Stan: wyłączone",
+  "gui.mediablocks.restart": "⟲ Od początku",
+  "gui.mediablocks.close": "Zamknij"
+}

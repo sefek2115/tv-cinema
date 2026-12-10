@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,on=False": {
+      "model": "mediablocks:block/projector_dummy"
+    },
+    "facing=north,on=True": {
+      "model": "mediablocks:block/projector_dummy_on"
+    },
+    "facing=east,on=False": {
+      "model": "mediablocks:block/projector_dummy",
+      "y": 90
+    },
+    "facing=east,on=True": {
+      "model": "mediablocks:block/projector_dummy_on",
+      "y": 90
+    },
+    "facing=south,on=False": {
+      "model": "mediablocks:block/projector_dummy",
+      "y": 180
+    },
+    "facing=south,on=True": {
+      "model": "mediablocks:block/projector_dummy_on",
+      "y": 180
+    },
+    "facing=west,on=False": {
+      "model": "mediablocks:block/projector_dummy",
+      "y": 270
+    },
+    "facing=west,on=True": {
+      "model": "mediablocks:block/projector_dummy_on",
+      "y": 270
+    }
+  }
+}
